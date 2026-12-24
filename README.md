@@ -2,7 +2,7 @@
 Platformă centralizată pentru accesul rapid la documentație , nomenclator medicamente și instrumente educaționale.
 # LunaFreyaMed – Portal Didactic și Documentare Medicală
 
-🌐 **Accesează aplicația live:** [(https://lunafreyamed.alexan.ro/)]
+🌐 **Accesează aplicația live:** [https://lunafreyamed.alexan.ro/](https://lunafreyamed.alexan.ro/)
 
 ## Despre proiect
 **LunaFreyaMed** este o platformă web gratuită creată pentru studenții la medicină, farmaciști și medici, care centralizează resurse clinice esențiale într-un singur loc.
